@@ -25,8 +25,10 @@ public class EndpointController {
 			List<Endpoint> endpoints = endpointRepository.findAll();
 			return ResponseEntity.ok(endpoints);
 		} else {
-			return endpointRepository.findById(id).map(ResponseEntity::ok).orElseGet(() -> ResponseEntity.notFound()
-					.build());
+			return endpointRepository
+					.findById(id)
+					.map(ResponseEntity::ok)
+					.orElseGet(() -> ResponseEntity.notFound().build());
 		}
 	}
 }
