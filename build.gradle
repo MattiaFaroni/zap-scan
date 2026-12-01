@@ -35,7 +35,7 @@ dependencies {
     implementation("org.apache.httpcomponents.client5:httpclient5:5.6.5")
 
     implementation("org.jsoup:jsoup:1.24.1")
-    implementation("io.github.openhtmltopdf:openhtmltopdf-pdfbox:1.1.110")
+    implementation("io.github.openhtmltopdf:openhtmltopdf-pdfbox:1.2.0")
 
     implementation("org.springframework.boot:spring-boot-starter-mail")
     implementation("org.springframework.boot:spring-boot-starter-data-jpa")
