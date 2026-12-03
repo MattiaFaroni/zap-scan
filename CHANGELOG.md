@@ -1,14 +1,14 @@
 ## Unversioned
 
 ### Dependency Versions
-- **SpringBoot** 4.1.2
-- **Sentry** 6.26.0
-- **Spotless** 8.11.0
+- **SpringBoot** 4.2.0
+- **Sentry** 6.28.0
+- **Spotless** 8.12.0
 - **Lombok** 1.18.48
-- **PostgreSQL** 42.7.14
+- **PostgreSQL** 42.7.15
 - **HttpClient5** 5.6.5
 - **Jsoup** 1.24.1
-- **OpenHtmlToPdf** 1.1.110
+- **OpenHtmlToPdf** 1.2.2
 
 ## Version 2.0.0
 **Release Date:** 2026-03-14
